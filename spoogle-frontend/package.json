@@ -17,9 +17,9 @@
     },
     "proxy": "http://localhost:8080",
     "dependencies": {
-        "@navikt/ds-css": "^8.23.1",
-        "@navikt/ds-react": "^8.23.1",
-        "@navikt/ds-tailwind": "^8.23.1",
+        "@navikt/ds-css": "^8.23.2",
+        "@navikt/ds-react": "^8.23.2",
+        "@navikt/ds-tailwind": "^8.23.2",
         "@tailwindcss/postcss": "^4.3.5",
         "classnames": "^2.5.1",
         "dayjs": "^1.11.23",
@@ -47,6 +47,6 @@
         "globals": "^17.14.0",
         "tailwindcss": "^4.3.5",
         "typescript": "^6.0.3",
-        "vite": "^8.3.8"
+        "vite": "^8.4.0"
     }
 }
